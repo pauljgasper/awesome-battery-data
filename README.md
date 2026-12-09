@@ -195,6 +195,7 @@ Started by Paul Gasper in 2025 as part of the Volta Foundation 2025 Battery Repo
 | galv                       | https://github.com/galv-team                                          | Python         | Cycler interfacing, automatic data harvesting, battery data management |
 | Universal Battery Database | https://github.com/Samuel-Buteau/universal-battery-database           | Python         | Battery data management                                                |
 | EISFitting                 | https://github.com/Samuel-Buteau/EISFitting                           | Python         | Equivalent circuit modeling                                            |
+| BMS Bench                  | https://github.com/jizzzzz/bms-bench                                  | Python         | Live BMS / fuel-gauge readout over I²C, UART, BLE; recording, analysis |
 
 # Databases and Collections
 ## Battery Data Collections
