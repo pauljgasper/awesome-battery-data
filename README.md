@@ -167,6 +167,7 @@ Started by Paul Gasper in 2025 as part of the Volta Foundation 2025 Battery Repo
 | CellModels                           | https://github.com/mjlacey/cellmodels                                                                                                 | Julia                         | Performance and cell balancing                                    |
 | batP2dFoam                        | https://github.com/redyxg/batP2dFoam                        | C++    | Cell electrochemical modeling, based on open source CFD platform OpenFOAM |
 | ICPD: ISEA Cell and Pack Database | https://git.rwth-aachen.de/isea/isea-cell-and-pack-database | Matlab | Performance and cell balancing                                            |
+| power-electronics-calculators | https://github.com/mosser200/power-electronics-calculators | Python | Battery heat generation (Bernardi), Peukert runtime, C-rate, cell balancing, BMS shunt/IMD, cold plate, and BESS sizing/aging calculations |
 
 ## Battery Data Analysis and Hardware Interface Code
 | Name                       | Reference                                                             | Language       | Description                                                            |
